@@ -85,7 +85,7 @@ body {
     max-width: 900px;
     margin: 0 auto;
     padding: 40px 20px;
-    margin-right: 320px; /* Make space for login form */
+    margin-right: calc(280px + 40px); /* Make space for login form (280px width + 40px padding) */
 }
 
 header {
@@ -153,9 +153,8 @@ footer {
 /* Responsive Design */
 @media (max-width: 768px) {
     .login-container {
-        width: calc(100% - 40px);
-        right: 20px;
         left: 20px;
+        right: 20px;
     }
     
     .content {
